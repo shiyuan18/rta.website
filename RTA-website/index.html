@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RTA | Rise Trading Academy - Premier Trading Education Malaysia</title>
+    
+    <!-- Google Search Console Ownership Verification Tag -->
+    <meta name="google-site-verification" content="YRF3U8xhWHVt33ByA6MnpMcDBXN-L5ymvZFLFLoTH8Y" />
+
+    <!-- Mobile Browser Tab & UI Accent Color (Ensures browser header matches RTA Gold theme) -->
+    <meta name="theme-color" content="#CA8A04">
+    <meta name="msapplication-navbutton-color" content="#CA8A04">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#CA8A04">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Rise Trading Academy (RTA) is Malaysia's premier trading education hub. Unlock institutional SMC strategies, live trading rooms, verified profit results, and join a physical hub of young analytical traders in Kuala Lumpur.">
+    <meta name="keywords" content="RTA, Rise Trading Academy, trading academy Malaysia, forex trading KL, learn trading Kuala Lumpur, Smart Money Concepts Malaysia, TradingView buy sell indicator, prop firm passing strategy, crypto trading Malaysia, SMC orderblocks, forex mentor KL">
+    <meta name="author" content="Rise Trading Academy">
+    <meta name="robots" content="index, follow">
+    <link class="canonical" href="https://rta25.pages.dev/">
+
+    <!-- Open Graph (OG) Facebook/Instagram/WhatsApp Meta Tags (Enhanced with absolute URLs to ensure rich preview works on WhatsApp/Telegram) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="RTA | Rise Trading Academy - Trade with Institutional Edge">
+    <meta property="og:description" content="Malaysia's premier analytical trading academy. Learn SMC, trade live with verified mentors 3-5 times a week, and gain exclusive access to the custom RTA indicator.">
+    <meta property="og:image" content="https://rta25.pages.dev/logo.jpg">
+    <meta property="og:image:secure_url" content="https://rta25.pages.dev/logo.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200"> <!-- Standard high-res OG width -->
+    <meta property="og:image:height" content="1200"> <!-- Standard high-res OG square height for crisp profile previews -->
+    <meta property="og:image:alt" content="Rise Trading Academy Gold Logo">
+    <meta property="og:url" content="https://rta25.pages.dev/">
+    <meta property="og:site_name" content="Rise Trading Academy">
+
+    <!-- Twitter/X Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RTA | Rise Trading Academy - Trade with Institutional Edge">
+    <meta name="twitter:description" content="Malaysia's premier analytical trading academy. Join our physical trading sessions in Kuala Lumpur and unlock custom TradingView indicators.">
+    <meta name="twitter:image" content="https://rta25.pages.dev/logo.jpg">
+    <meta name="twitter:image:alt" content="Rise Trading Academy Gold Logo">
+
+    <!-- JSON-LD Structured Schema Markup (Google Search Booster) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Rise Trading Academy",
+      "alternateName": "RTA",
+      "description": "Premier trading academy in Kuala Lumpur, Malaysia, specializing in institutional SMC order block trading, custom algorithms, and professional live mentorship.",
+      "url": "https://rta25.pages.dev/",
+      "logo": "https://rta25.pages.dev/logo.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kuala Lumpur",
+        "addressCountry": "MY"
+      },
+      "sameAs": [
+        "https://www.instagram.com/rise.tradingacademy"
+      ]
+    }
+    </script>
+
+    <!-- Favicon (Browser Tab Icon) -->
+    <link rel="icon" href="logo.jpg" type="image/jpeg">
+    <link rel="shortcut icon" href="logo.jpg" type="image/jpeg">
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Montserrat', 'sans-serif'], },
+                    colors: { gold: { 300: '#FDE047', 400: '#FACC15', 500: '#EAB308', 600: '#CA8A04', 700: '#A16207', }, dark: { 900: '#0a0a0a', 950: '#050505', } },
+                    animation: { 
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 5s ease-in-out infinite',
+                        'aurora-slow': 'aurora 20s ease infinite',
+                        'aurora-mid': 'aurora 15s ease infinite reverse',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-12px)' },
+                        },
+                        aurora: {
+                            '0%, 100%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(80px, -120px) scale(1.3)' },
+                            '66%': { transform: 'translate(-60px, 80px) scale(0.8)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #030303; color: #f5f5f5; overflow-x: hidden; }
+        .text-gold-gradient { background: linear-gradient(to right, #FDE047, #EAB308, #CA8A04); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        
+        .glass-card { 
+            background: rgba(18, 18, 18, 0.65); 
+            backdrop-filter: blur(20px); 
+            border: 1px solid rgba(234, 179, 8, 0.12); 
+            transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1); /* Faster, snappier transition */
+        }
+        
+        .glass-card:hover { 
+            border-color: rgba(234, 179, 8, 0.6); 
+            transform: translateY(-6px) scale(1.01); /* Reduced distance slightly to avoid layout shifts */
+            box-shadow: 0 15px 30px -10px rgba(234, 179, 8, 0.35); 
+            z-index: 10;
+        }
+
+        .btn-gold { background: linear-gradient(to right, #EAB308, #CA8A04); color: #000; transition: all 0.2s ease; box-shadow: 0 4px 15px -3px rgba(234, 179, 8, 0.4); }
+        .btn-gold:hover { box-shadow: 0 0 20px -3px rgba(234, 179, 8, 0.5); transform: scale(1.03); }
+        
+        .bg-glow { position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(234,179,8,0.08) 0%, rgba(5,5,5,0) 70%); top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: -1; pointer-events: none; }
+        
+        /* Smooth Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #030303; }
+        ::-webkit-scrollbar-thumb { background: #EAB308; border-radius: 10px; }
+
+        #mobile-menu { transition: all 0.2s ease-in-out; }
+
+        input[type="date"]::-webkit-calendar-picker-indicator {
+            filter: invert(1);
+            cursor: pointer;
+        }
+
+        /* 3D Cylindrical Globe/Carousel Layout */
+        .globe-container {
+            perspective: 1200px;
+            overflow: visible;
+            width: 100%;
+            height: 480px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .globe-carousel {
+            width: 320px;
+            height: 400px;
+            position: absolute;
+            transform-style: preserve-3d;
+            transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1); /* Faster, responsive carousel spin */
+            cursor: grab;
+        }
+
+        .globe-carousel:active {
+            cursor: grabbing;
+        }
+
+        /* Calculated mathematically for 7 sides now. Radius of cylinder is updated to 330px to maintain structure */
+        .globe-card {
+            position: absolute;
+            width: 320px;
+            height: 400px;
+            left: 0;
+            top: 0;
+            background: rgba(18, 18, 18, 0.95);
+            border: 1.5px solid rgba(234, 179, 8, 0.15);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 24px;
+            backface-visibility: hidden;
+            user-select: none;
+            transition: border-color 0.25s, box-shadow 0.25s, opacity 0.4s ease-in-out;
+            overflow: hidden;
+        }
+
+        .globe-card:hover {
+            border-color: rgba(234, 179, 8, 0.5);
+            box-shadow: 0 0 25px rgba(234, 179, 8, 0.25);
+        }
+
+        /* Live Chat Widget Styling */
+        .live-chat-bubble {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            cursor: pointer;
+            transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .live-chat-bubble:hover {
+            transform: scale(1.08) rotate(3deg);
+        }
+
+        .live-chat-panel {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            width: 360px;
+            height: 480px;
+            background: #0a0a0a;
+            border: 1.5px solid rgba(234, 179, 8, 0.2);
+            border-radius: 24px;
+            z-index: 1000;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+            transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* Cyber-Grid Pattern Styling */
+        .cyber-grid {
+            background-size: 60px 60px;
+            background-image: 
+                linear-gradient(to right, rgba(234, 179, 8, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(234, 179, 8, 0.03) 1px, transparent 1px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-black relative">
+
+    <!-- GLOBAL PERSISTENT CYBER BACKGROUND WRAPPER -->
+    <div class="fixed inset-0 w-full h-full z-0 pointer-events-none overflow-hidden">
+        <!-- Technical Grid -->
+        <div class="absolute inset-0 w-full h-full cyber-grid opacity-80"></div>
+        
+        <!-- Ambient Aurora Lights (Gold / Amber / Dark-Orange) -->
+        <div id="aurora1" class="absolute top-[10%] left-[-10%] w-[600px] h-[600px] bg-gold-500/12 blur-[120px] rounded-full animate-aurora-slow"></div>
+        <div id="aurora2" class="absolute top-[50%] right-[-15%] w-[700px] h-[700px] bg-gold-600/10 blur-[150px] rounded-full animate-aurora-mid"></div>
+        <div id="aurora3" class="absolute bottom-[-10%] left-[10%] w-[650px] h-[650px] bg-gold-700/12 blur-[130px] rounded-full animate-aurora-slow"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-dark-950/80 backdrop-blur-md border-b border-white/5 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-50">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer group" onclick="window.scrollTo(0,0)">
+                    <img src="logo.jpg" alt="RTA Logo" class="h-12 w-12 object-cover rounded-md border border-gold-500/30 group-hover:border-gold-500 transition-colors">
+                    <span class="font-black text-2xl tracking-wider text-gold-gradient">RTA</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" data-i18n="nav_home" class="text-sm font-semibold tracking-wide text-gray-300 hover:text-gold-400 transition-colors uppercase">Home</a>
+                    <a href="#features" data-i18n="nav_benefits" class="text-sm font-semibold tracking-wide text-gray-300 hover:text-gold-400 transition-colors uppercase">Benefits</a>
+                    <a href="#indicator" data-i18n="nav_indicator" class="text-sm font-semibold tracking-wide text-gray-300 hover:text-gold-400 transition-colors uppercase">Indicator</a>
+                    <a href="#career" data-i18n="nav_career" class="text-sm font-semibold tracking-wide text-gray-300 hover:text-gold-400 transition-colors uppercase">Career Path</a>
+                    <a href="#proofs" data-i18n="nav_proofs" class="text-sm font-semibold tracking-wide text-gray-300 hover:text-gold-400 transition-colors uppercase">Testimonials</a>
+                    <a href="#community" data-i18n="nav_community" class="text-sm font-semibold tracking-wide text-gray-300 hover:text-gold-400 transition-colors uppercase">Community</a>
+                    <a href="#join" data-i18n="nav_join" class="btn-gold px-6 py-2.5 rounded-full font-bold text-sm uppercase tracking-wider">Join Academy</a>
+                    
+                    <!-- Desktop Language Switcher -->
+                    <div class="relative group cursor-pointer">
+                        <button class="flex items-center gap-1 text-gray-300 hover:text-white uppercase font-bold text-sm bg-white/5 px-3 py-1.5 rounded-full border border-white/10 transition-colors">
+                            <i class="ph-bold ph-globe"></i> <span id="current-lang-desktop">EN</span>
+                        </button>
+                        <div class="absolute right-0 mt-2 w-32 bg-dark-950 border border-white/10 rounded-xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all flex flex-col overflow-hidden z-50">
+                            <button onclick="setLang('en')" class="px-4 py-3 text-sm text-left hover:bg-gold-500/20 text-white font-semibold transition-colors">🇬🇧 English</button>
+                            <button onclick="setLang('ms')" class="px-4 py-3 text-sm text-left hover:bg-gold-500/20 text-white font-semibold transition-colors border-t border-white/5">🇲🇾 B. Melayu</button>
+                            <button onclick="setLang('zh')" class="px-4 py-3 text-sm text-left hover:bg-gold-500/20 text-white font-semibold transition-colors border-t border-white/5">🇨🇳 中文</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center gap-4">
+                    <!-- Mobile Language Switcher (Tap to cycle) -->
+                    <button onclick="cycleLang()" class="flex items-center gap-1 text-gray-300 hover:text-white uppercase font-bold text-xs bg-white/5 px-2 py-1.5 rounded border border-white/10">
+                        <i class="ph-bold ph-globe"></i> <span id="current-lang-mobile">EN</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="ph ph-list text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-dark-900 border-b border-white/10 relative z-50">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="#home" data-i18n="nav_home" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-400 uppercase">Home</a>
+                <a href="#features" data-i18n="nav_benefits" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-400 uppercase">Benefits</a>
+                <a href="#indicator" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-400 uppercase">Indicator</a>
+                <a href="#career" data-i18n="nav_career" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-400 uppercase">Career Path</a>
+                <a href="#proofs" data-i18n="nav_proofs" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-400 uppercase">Testimonials</a>
+                <a href="#community" data-i18n="nav_community" class="block px-3 py-3 text-base font-medium text-gray-300 hover:text-gold-400 uppercase">Community</a>
+                <a href="#join" class="block px-3 py-4 mt-2 text-center btn-gold rounded-md font-bold text-base uppercase mx-2">Join Academy</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Motion Video Background -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-screen flex items-center z-10">
+        <!-- Snappy Background Looping Video -->
+        <div class="absolute inset-0 w-full h-full overflow-hidden z-0">
+            <video id="bgVideo" autoplay loop muted playsinline class="w-full h-full object-cover opacity-25 transition-opacity duration-1000">
+                <source src="background.mp4" type="video/mp4">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-digital-connection-background-39871-large.mp4" type="video/mp4">
+            </video>
+            <div class="absolute inset-0 bg-gradient-to-b from-dark-950/20 via-dark-950/80 to-dark-950"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center flex flex-col items-center">
+            
+            <div class="relative w-56 h-56 md:w-72 md:h-72 mb-6 group cursor-default flex items-center justify-center animate-float" data-aos="zoom-in">
+                <div class="absolute inset-0 bg-gold-500 rounded-full blur-[80px] opacity-20 group-hover:opacity-40 transition-opacity duration-700"></div>
+                <img src="logo.jpg" alt="Rise Trading Academy Logo" class="relative z-10 w-full h-full object-contain drop-shadow-[0_0_25px_rgba(234,179,8,0.4)] rounded-3xl transition-transform duration-500 group-hover:scale-105 animate-none">
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-black mb-4 leading-tight tracking-tight" data-i18n="hero_title" data-aos="fade-up" data-aos-delay="100">
+                Rise Trading <span class="text-gold-gradient">Academy</span>
+            </h1>
+            
+            <p class="mt-2 text-xl md:text-2xl font-bold text-white mb-4 tracking-wide uppercase" data-i18n="hero_sub" data-aos="fade-up" data-aos-delay="150">
+                Trade with Edge. Grow with Community.
+            </p>
+            
+            <p class="mt-2 max-w-2xl text-lg md:text-xl text-gray-400 mx-auto mb-10 leading-relaxed" data-i18n="hero_desc" data-aos="fade-up" data-aos-delay="200">
+                The modern hub for dedicated traders. Unlock live mentorship, institutional-grade tools, and a relentless young community designed to forge your financial freedom.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center" data-aos="fade-up" data-aos-delay="250">
+                <a href="#join" data-i18n="hero_btn1" class="btn-gold px-8 py-4 rounded-full font-bold text-lg uppercase tracking-wide w-full sm:w-auto text-center flex items-center justify-center gap-2">
+                    Start Your Rise <i class="ph-bold ph-arrow-right"></i>
+                </a>
+                <a href="#features" data-i18n="hero_btn2" class="px-8 py-4 rounded-full font-bold text-lg uppercase tracking-wide w-full sm:w-auto text-center bg-white/5 border border-white/10 hover:bg-white/10 transition-colors text-white">
+                    Explore Benefits
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features Section -->
+    <section id="features" class="py-24 relative z-10 border-t border-b border-white/5 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-5xl font-black mb-4 uppercase tracking-tight" data-i18n="feat_title">Why Choose <span class="text-gold-gradient">RTA?</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto" data-i18n="feat_sub">We provide the blueprint, the tools, and the environment. You bring the execution.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Feature 1 -->
+                <div class="glass-card p-8 rounded-2xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="50">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-video-camera text-8xl text-gold-500"></i></div>
+                    <div class="h-14 w-14 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center mb-6 shadow-lg shadow-gold-500/20 group-hover:scale-110 transition-transform"><i class="ph-bold ph-video-camera text-black text-2xl"></i></div>
+                    <h3 class="text-xl font-bold mb-3 text-white" data-i18n="f1_title">Live Trading Sessions</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="f1_desc">Copy our exact moves. Trade live with our mentors 3-5 times a week and lock in real-time profits together.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="glass-card p-8 rounded-2xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-whatsapp-logo text-8xl text-gold-500"></i></div>
+                    <div class="h-14 w-14 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center mb-6 shadow-lg shadow-gold-500/20 group-hover:scale-110 transition-transform"><i class="ph-bold ph-users text-black text-2xl"></i></div>
+                    <h3 class="text-xl font-bold mb-3 text-white" data-i18n="f2_title">Interactive Community</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="f2_desc">Never trade alone. Get instant 24/7 access to our VIP WhatsApp group for daily sniper entries and market breakdowns.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="glass-card p-8 rounded-2xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="150">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-trend-up text-8xl text-gold-500"></i></div>
+                    <div class="h-14 w-14 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center mb-6 shadow-lg shadow-gold-500/20 group-hover:scale-110 transition-transform"><i class="ph-bold ph-chart-line-up text-black text-2xl"></i></div>
+                    <h3 class="text-xl font-bold mb-3 text-white" data-i18n="f3_title">Proprietary RTA Indicator</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="f3_desc">Filter the noise. Spot high-probability setups instantly with our custom algorithm's clear Buy & Sell signals. <span class="text-gold-400 text-xs font-semibold block mt-1">(Premium Add-on)</span></p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="glass-card p-8 rounded-2xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="50">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-gift text-8xl text-gold-500"></i></div>
+                    <div class="h-14 w-14 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center mb-6 shadow-lg shadow-gold-500/20 group-hover:scale-110 transition-transform"><i class="ph-bold ph-gift text-black text-2xl"></i></div>
+                    <h3 class="text-xl font-bold mb-3 text-white" data-i18n="f4_title">Exciting Lucky Draws</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="f4_desc">Win free trading capital. We relentlessly reward our active members with cash giveaways, funded accounts, and exclusive gear.</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="glass-card p-8 rounded-2xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-handshake text-8xl text-gold-500"></i></div>
+                    <div class="h-14 w-14 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center mb-6 shadow-lg shadow-gold-500/20 group-hover:scale-110 transition-transform"><i class="ph-bold ph-shield-check text-black text-2xl"></i></div>
+                    <h3 class="text-xl font-bold mb-3 text-white" data-i18n="f5_title">Flexible Capital Onboarding</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="f5_desc">Low capital? No problem. We offer highly tailored entry tiers so passionate traders can start scaling their accounts fast.</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="glass-card p-8 rounded-2xl relative overflow-hidden group" data-aos="fade-up" data-aos-delay="150">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity"><i class="ph-fill ph-medal text-8xl text-gold-500"></i></div>
+                    <div class="h-14 w-14 rounded-xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center mb-6 shadow-lg shadow-gold-500/20 group-hover:scale-110 transition-transform"><i class="ph-bold ph-medal text-black text-2xl"></i></div>
+                    <h3 class="text-xl font-bold mb-3 text-white" data-i18n="f6_title">Battle-Tested Masters</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="f6_desc">No fake flexes, just raw withdrawals. Learn the exact winning blueprints from verified mentors who pull consistent daily profits.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Indicator Spotlight Section -->
+    <section id="indicator" class="py-24 relative z-10 overflow-hidden bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2" data-aos="fade-right">
+                    <div data-i18n="ind_badge" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/10 border border-gold-500/20 mb-6 text-gold-400 text-sm font-bold uppercase tracking-wider">
+                        <i class="ph-fill ph-star"></i> Premium Tool
+                    </div>
+                    <h2 class="text-3xl md:text-5xl font-black mb-6 leading-tight" data-i18n="ind_title">
+                        The RTA <br><span class="text-gold-gradient">Signal Indicator</span>
+                    </h2>
+                    <p class="text-gray-400 mb-8 text-lg leading-relaxed" data-i18n="ind_desc">
+                        Take the guesswork out of your charting. Available exclusively for TradingView, our custom algorithm highlights high-probability reversal zones and momentum shifts in real-time.
+                    </p>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-start gap-3 group">
+                            <i class="ph-fill ph-check-circle text-gold-500 text-xl mt-1 group-hover:scale-125 transition-transform"></i>
+                            <span class="text-gray-300" data-i18n="ind_li1">Clear Buy & Sell confirmation signals</span>
+                        </li>
+                        <li class="flex items-start gap-3 group">
+                            <i class="ph-fill ph-check-circle text-gold-500 text-xl mt-1 group-hover:scale-125 transition-transform"></i>
+                            <span class="text-gray-300" data-i18n="ind_li2">Customizable alerts sent straight to your phone</span>
+                        </li>
+                        <li class="flex items-start gap-3 group">
+                            <i class="ph-fill ph-check-circle text-gold-500 text-xl mt-1 group-hover:scale-125 transition-transform"></i>
+                            <span class="text-gray-300" data-i18n="ind_li3">Works on Forex, Crypto, and Indices</span>
+                        </li>
+                    </ul>
+                    <!-- Directly routes indicator inquiries to Master JJ (601124322543) -->
+                    <button onclick="contactJJ()" data-i18n="ind_btn" class="px-8 py-4 rounded-full font-bold text-sm uppercase tracking-wide bg-white/5 border border-gold-500/30 hover:bg-gold-500/10 transition-all text-gold-400 flex items-center gap-2 transform hover:scale-105">
+                        Get the Indicator <i class="ph-bold ph-lock-key"></i>
+                    </button>
+                </div>
+                
+                <!-- Mockup Graphic -->
+                <div class="lg:w-1/2 relative w-full aspect-video rounded-2xl border border-white/10 overflow-hidden bg-dark-900 shadow-2xl shadow-gold-500/10 group" data-aos="fade-left">
+                    <div class="absolute inset-0 p-4 flex flex-col justify-end">
+                        <div class="flex items-end gap-1 w-full h-full opacity-60">
+                            <div class="w-1/12 bg-red-500/80 h-1/3 rounded-t-sm hover:h-[35%] transition-all"></div>
+                            <div class="w-1/12 bg-green-500/80 h-2/3 rounded-t-sm relative hover:h-[70%] transition-all"><div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-gold-500 text-black text-xs font-bold px-2 py-1 rounded animate-bounce">BUY</div></div>
+                            <div class="w-1/12 bg-green-500/80 h-3/4 rounded-t-sm hover:h-[80%] transition-all"></div>
+                            <div class="w-1/12 bg-red-500/80 h-1/2 rounded-t-sm hover:h-[55%] transition-all"></div>
+                            <div class="w-1/12 bg-red-500/80 h-1/4 rounded-t-sm relative hover:h-[30%] transition-all"><div class="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded animate-bounce">SELL</div></div>
+                            <div class="w-1/12 bg-green-500/80 h-2/5 rounded-t-sm hover:h-[45%] transition-all"></div>
+                            <div class="w-1/12 bg-green-500/80 h-3/5 rounded-t-sm hover:h-[65%] transition-all"></div>
+                            <div class="w-1/12 bg-green-500/80 h-full rounded-t-sm relative hover:h-[95%] transition-all"><div class="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-gold-500 text-black text-xs font-bold px-2 py-1 rounded animate-bounce">BUY</div></div>
+                        </div>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6 p-4 glass-card rounded-xl transform group-hover:scale-105 transition-transform">
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-3"><img src="logo.jpg" alt="RTA Logo" class="w-8 h-8 rounded"><span class="font-bold text-white">RTA Pro Signal v2.0</span></div>
+                            <span class="text-green-400 font-mono font-bold">+142 Pips</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introducing Broker (IB) Career Section -->
+    <section id="career" class="py-24 relative z-10 border-t border-white/5 bg-transparent overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-16">
+                <div class="lg:w-1/2" data-aos="fade-left">
+                    <div data-i18n="career_badge" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/10 border border-gold-500/20 mb-6 text-gold-400 text-sm font-bold uppercase tracking-wider">
+                        <i class="ph-bold ph-briefcase"></i> Partner Program
+                    </div>
+                    <h2 class="text-3xl md:text-5xl font-black mb-6 leading-tight text-white" data-i18n="career_title">
+                        Earn Daily Passive Income. <br><span class="text-gold-gradient">No Trading Required.</span>
+                    </h2>
+                    <p class="text-gray-400 mb-8 text-lg leading-relaxed" data-i18n="career_desc">
+                        Don't want to risk your own capital on charts? No problem. Join our elite IB (Introducing Broker) Partner Path. Simply share your custom invite link, build your team, and generate daily passive commissions. It is the ultimate side hustle for university students and ambitious earners.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
+                        <div class="glass-card p-5 rounded-xl border border-white/10">
+                            <div class="h-10 w-10 rounded-lg bg-gold-500/10 flex items-center justify-center text-gold-400 mb-3 text-xl"><i class="ph-bold ph-clock"></i></div>
+                            <h4 class="font-bold text-white uppercase text-xs tracking-wider" data-i18n="ib_f1_title">MYT 7:00 AM Payouts</h4>
+                            <p class="text-gray-500 text-[11px] mt-1 leading-relaxed" data-i18n="ib_f1_desc">Commissions are calculated automatically and credited straight to your partner wallet every single morning with absolute precision.</p>
+                        </div>
+                        <div class="glass-card p-5 rounded-xl border border-white/10">
+                            <div class="h-10 w-10 rounded-lg bg-gold-500/10 flex items-center justify-center text-gold-400 mb-3 text-xl"><i class="ph-bold ph-users-three"></i></div>
+                            <h4 class="font-bold text-white uppercase text-xs tracking-wider" data-i18n="ib_f2_title">Grow Sub-IB Teams</h4>
+                            <p class="text-gray-500 text-[11px] mt-1 leading-relaxed" data-i18n="ib_f2_desc">Build a massive partner network. When friends sign up and build their teams under you, earn automated commission overrides.</p>
+                        </div>
+                    </div>
+                    <!-- Launches the Select Partner Modal (John or Eugene Selection) -->
+                    <button onclick="openCareerModal()" data-i18n="career_btn" class="inline-flex items-center gap-2 btn-gold px-8 py-4 rounded-full font-bold text-sm uppercase tracking-wider shadow-lg shadow-gold-500/20 transform hover:scale-105 transition-all">
+                        Start Earning With Us <i class="ph-bold ph-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <!-- IB Visualization Graphic Card -->
+                <div class="lg:w-1/2 w-full" data-aos="fade-right">
+                    <div class="glass-card p-8 rounded-3xl border border-white/10 relative overflow-hidden bg-[#080808]/90 shadow-2xl">
+                        <div class="absolute -right-20 -top-20 w-60 h-60 bg-gold-500/10 blur-[80px] rounded-full"></div>
+                        <div class="flex justify-between items-center border-b border-white/5 pb-6 mb-6">
+                            <div class="flex items-center gap-3">
+                                <img src="logo.jpg" alt="RTA Logo" class="w-10 h-10 object-cover rounded-xl border border-gold-500/20">
+                                <div>
+                                    <h4 class="font-black text-sm tracking-tight text-white uppercase">RTA Partner Mainframe</h4>
+                                    <p class="text-[9px] text-gold-500 font-bold tracking-widest uppercase mt-0.5">Tier 4 Regional Director</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-mono font-bold bg-green-500/10 text-green-400 border border-green-500/20 px-3 py-1.5 rounded-full uppercase tracking-wider">Sync Active</span>
+                        </div>
+
+                        <!-- Stats Meter inside visual mockup -->
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between text-xs font-bold uppercase tracking-wider mb-2">
+                                    <span class="text-gray-400" data-i18n="ib_m1">Daily Lot Volume</span>
+                                    <span class="text-white font-mono">1,420 / 2,000 Lots</span>
+                                </div>
+                                <div class="w-full bg-dark-900 rounded-full h-2.5 overflow-hidden border border-white/5">
+                                    <div class="bg-gradient-to-r from-gold-500 to-gold-400 h-full rounded-full" style="width: 71%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-dark-900 border border-white/5 rounded-2xl p-4 text-center">
+                                    <p class="text-[9px] text-gray-500 font-bold uppercase tracking-wider" data-i18n="ib_m2">Daily Commission (MYT 7:00 AM)</p>
+                                    <p class="text-xl font-black text-green-400 mt-1 font-mono">+$842.15</p>
+                                </div>
+                                <div class="bg-dark-900 border border-white/5 rounded-2xl p-4 text-center">
+                                    <p class="text-[9px] text-gray-500 font-bold uppercase tracking-wider" data-i18n="ib_m3">Sub-IB Network Size</p>
+                                    <p class="text-xl font-black text-white mt-1 font-mono">32 Partners</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Commission stream snippet -->
+                            <div class="bg-dark-950 rounded-xl p-4 border border-white/5 space-y-2.5 text-[11px] font-semibold font-mono">
+                                <div class="flex justify-between items-center text-green-400/90">
+                                    <span>[07:00 AM MYT] Tier 4 Lot Payout</span>
+                                    <span>+$540.00 USD</span>
+                                </div>
+                                <div class="flex justify-between items-center text-gold-400">
+                                    <span>[07:00 AM MYT] Sub-IB Override Payout</span>
+                                    <span>+$302.15 USD</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS & PROOF OF PROFIT -->
+    <section id="proofs" class="py-24 relative z-10 overflow-hidden bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span data-i18n="t_badge" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/10 border border-gold-500/20 mb-4 text-gold-400 text-xs font-bold uppercase tracking-wider">
+                    <i class="ph-bold ph-medal"></i> Verified Profits
+                </span>
+                <h2 class="text-3xl md:text-5xl font-black mb-4 uppercase tracking-tight text-white" data-i18n="t_title">
+                    Results <span class="text-gold-gradient">Don't Lie</span>
+                </h2>
+                <p class="text-gray-400 max-w-2xl mx-auto" data-i18n="t_sub">
+                    Swipe or drag the 3D globe to see live trading results and community gatherings straight from our WhatsApp VIP group.
+                </p>
+            </div>
+
+            <!-- 3D Carousel Wrapper -->
+            <div class="globe-container" data-aos="zoom-in" data-aos-delay="100" id="carousel-outer-wrap">
+                <div class="globe-carousel" id="3d-carousel">
+                    <!-- Card 1: Profit Proof MT5 -->
+                    <div class="globe-card">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="text-[10px] font-bold text-gold-400 uppercase tracking-widest bg-gold-500/10 px-2 py-1 rounded">Live MT5 Execution</span>
+                                <i class="ph-fill ph-chart-line text-green-500 text-2xl animate-pulse"></i>
+                            </div>
+                            <div class="bg-dark-900 border border-white/5 rounded-xl p-3 mb-4 text-center relative overflow-hidden h-32 flex flex-col justify-end">
+                                <div class="absolute inset-0 bg-cover bg-center opacity-40 transition-transform duration-500 hover:scale-110" style="background-image: url('result.jpeg')"></div>
+                                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                                <div class="relative z-10">
+                                    <p class="text-gray-300 text-[9px] font-black uppercase tracking-wider">XAUUSD Multi-Position Run</p>
+                                    <h4 class="text-2xl font-black text-green-400 font-mono mt-0.5">+$1,580.00</h4>
+                                    <p class="text-[9px] text-green-400 mt-2 flex items-center justify-center gap-1 font-semibold">
+                                        <i class="ph-fill ph-check-circle text-green-400"></i> Sniper Confirmation
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-300 text-xs leading-relaxed italic">"Master JJ's premium indicators caught the structural liquidity grab cleanly. Absolutely insane sniper execution!"</p>
+                            <div class="flex items-center gap-3 mt-4 border-t border-white/5 pt-4">
+                                <div class="w-8 h-8 rounded-full bg-gold-500/10 flex items-center justify-center font-bold text-gold-400 text-xs">A</div>
+                                <div>
+                                    <h5 class="text-[11px] font-bold text-white uppercase">Ameerul F.</h5>
+                                    <p class="text-[9px] text-gray-500 uppercase font-semibold">Intermediate Trader (2 yrs)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: WhatsApp Chat Screenshot -->
+                    <div class="globe-card">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="text-[10px] font-bold text-gold-400 uppercase tracking-widest bg-gold-500/10 px-2 py-1 rounded">Community Chat</span>
+                                <i class="ph-fill ph-chat-circle text-gold-500 text-2xl"></i>
+                            </div>
+                            <div class="space-y-2 bg-dark-900 border border-white/5 rounded-xl p-3 mb-4 text-[10px] font-semibold">
+                                <div class="border-l-2 border-gold-500 pl-2">
+                                    <p class="text-gold-400 text-[9px] font-black">@Eugene_RTA</p>
+                                    <p class="text-gray-400 italic">"Entry completed at 2031.5. TP hit."</p>
+                                </div>
+                                <div class="bg-gold-500/10 p-2 rounded text-white italic text-[11px]">
+                                    "Locked in 80 pips! Easiest withdrawal of my life."
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-300 text-xs leading-relaxed italic">"The live calls inside VIP WhatsApp group are completely different. No lag, pure execution, instant results."</p>
+                            <div class="flex items-center gap-3 mt-4 border-t border-white/5 pt-4">
+                                <div class="w-8 h-8 rounded-full bg-gold-500/10 flex items-center justify-center font-bold text-gold-400 text-xs">L</div>
+                                <div>
+                                    <h5 class="text-[11px] font-bold text-white uppercase">Lucas Tan</h5>
+                                    <p class="text-[9px] text-gray-500 uppercase font-semibold">Funded Trader (1 yr)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Index Trade -->
+                    <div class="globe-card">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="text-[10px] font-bold text-gold-400 uppercase tracking-widest bg-gold-500/10 px-2 py-1 rounded">US30 Indices</span>
+                                <i class="ph-fill ph-trend-up text-green-500 text-2xl"></i>
+                            </div>
+                            <div class="bg-dark-900 border border-white/5 rounded-xl p-3 mb-4 text-center relative overflow-hidden h-32 flex flex-col justify-center">
+                                <div class="absolute inset-0 opacity-40 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&q=80&w=350')"></div>
+                                <div class="relative z-10">
+                                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Compound Return</p>
+                                    <h4 class="text-3xl font-black text-green-400 mt-1 font-mono">+$8,920.00</h4>
+                                    <p class="text-[9px] text-gray-400 mt-2 flex items-center justify-center gap-1 font-semibold">
+                                        <i class="ph-fill ph-shield-check text-green-400"></i> Funded Challenge Passed
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-300 text-xs leading-relaxed italic">"Passed my 100k prop firm challenge in just 3 trading days copying the Live NY session flow. This is gold standard."</p>
+                            <div class="flex items-center gap-3 mt-4 border-t border-white/5 pt-4">
+                                <div class="w-8 h-8 rounded-full bg-gold-500/10 flex items-center justify-center font-bold text-gold-400 text-xs">M</div>
+                                <div>
+                                    <h5 class="text-[11px] font-bold text-white uppercase">Muaz Harith</h5>
+                                    <p class="text-[9px] text-gray-500 uppercase font-semibold">Advanced Swing Trader (3 yrs)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: High Payout Verification -->
+                    <div class="globe-card">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="text-[10px] font-bold text-gold-400 uppercase tracking-widest bg-gold-500/10 px-2 py-1 rounded">Consolidated Yield</span>
+                                <i class="ph-fill ph-bank text-green-500 text-2xl"></i>
+                            </div>
+                            <div class="bg-dark-900 border border-white/5 rounded-xl p-3 mb-4 text-center relative overflow-hidden h-32 flex flex-col justify-end">
+                                <div class="absolute inset-0 bg-cover bg-center opacity-40 transition-transform duration-500 hover:scale-110" style="background-image: url('money.jpeg')"></div>
+                                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+                                <div class="relative z-10">
+                                    <p class="text-gray-300 text-[9px] font-black uppercase tracking-wider">Weekly Withdrawal Volume</p>
+                                    <h4 class="text-2xl font-black text-green-400 font-mono mt-0.5">RM 25,000+</h4>
+                                    <p class="text-[8px] text-gold-500 mt-1 flex items-center justify-center gap-1 font-bold">
+                                        <i class="ph-fill ph-wallet"></i> Secured Capital Release
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-300 text-xs leading-relaxed italic">"RTA is the absolute real deal. The proprietary indicators spot macro trend shifts before they even hit retail news channels."</p>
+                            <div class="flex items-center gap-3 mt-4 border-t border-white/5 pt-4">
+                                <div class="w-8 h-8 rounded-full bg-gold-500/10 flex items-center justify-center font-bold text-gold-400 text-xs">J</div>
+                                <div>
+                                    <h5 class="text-[11px] font-bold text-white uppercase">Jason Low</h5>
+                                    <p class="text-[9px] text-gray-500 uppercase font-semibold">Crypto Day Trader (4 yrs)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Physical Hub Testimonial -->
+                    <div class="globe-card">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="text-[10px] font-bold text-gold-400 uppercase tracking-widest bg-gold-500/10 px-2 py-1 rounded">Physical Hub Mentorship</span>
+                                <i class="ph-fill ph-users-three text-gold-500 text-2xl"></i>
+                            </div>
+                            <div class="bg-dark-950 border border-white/5 rounded-xl p-3 mb-4 text-center relative overflow-hidden h-32 flex flex-col justify-center">
+                                <div class="absolute inset-0 opacity-40 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&q=80&w=350')"></div>
+                                <div class="relative z-10">
+                                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Live Hub Class</p>
+                                    <h4 class="text-sm font-black text-white mt-1 uppercase">1-on-1 Audited Session</h4>
+                                    <p class="text-[9px] text-gold-500 mt-2 flex items-center justify-center gap-1 font-semibold">
+                                        <i class="ph-bold ph-map-pin"></i> Kuala Lumpur, MY
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-300 text-xs leading-relaxed italic">"Nothing beats the physical classes at the hub. Mentors corrected my emotional bad habits instantly. Highly recommended."</p>
+                            <div class="flex items-center gap-3 mt-4 border-t border-white/5 pt-4">
+                                <div class="w-8 h-8 rounded-full bg-gold-500/10 flex items-center justify-center font-bold text-gold-400 text-xs">E</div>
+                                <div>
+                                    <h5 class="text-[11px] font-bold text-white uppercase">Eliza Syarif</h5>
+                                    <p class="text-[9px] text-gray-500 uppercase font-semibold">Full Time Scalper (1 yr)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: TradingView Chart Signal Proof -->
+                    <div class="globe-card">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span class="text-[10px] font-bold text-gold-400 uppercase tracking-widest bg-gold-500/10 px-2 py-1 rounded">Whitelisted Indicator</span>
+                                <i class="ph-fill ph-chart-pie-slice text-gold-500 text-2xl"></i>
+                            </div>
+                            <div class="bg-dark-900 border border-white/5 rounded-xl p-3 mb-4 text-center relative overflow-hidden h-32 flex flex-col justify-center">
+                                <div class="absolute inset-0 opacity-40 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&q=80&w=350')"></div>
+                                <div class="relative z-10">
+                                    <p class="text-gray-400 text-[10px] font-bold uppercase tracking-wider">Proprietary Algorithm</p>
+                                    <h4 class="text-xl font-black text-white mt-1 font-mono">RTA Core v2.1</h4>
+                                    <p class="text-[9px] text-green-400 mt-2 flex items-center justify-center gap-1 font-semibold">
+                                        <i class="ph-fill ph-cpu"></i> API Integrated
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-gray-300 text-xs leading-relaxed italic">"Literally just open your chart, wait for the whitelisted indicator alerts, and execute. Simplified my risk setup completely."</p>
+                            <div class="flex items-center gap-3 mt-4 border-t border-white/5 pt-4">
+                                <div class="w-8 h-8 rounded-full bg-gold-500/10 flex items-center justify-center font-bold text-gold-400 text-xs">N</div>
+                                <div>
+                                    <h5 class="text-[11px] font-bold text-white uppercase">Nicholas Wong</h5>
+                                    <p class="text-[9px] text-gray-500 uppercase font-semibold">Algorithmic Trader (2 yrs)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 7: RTA Community Gathering -->
+                    <div class="globe-card">
+                        <div>
+                            <div class="flex justify-between items-start mb-4">
+                                <span data-i18n="card7_header" class="text-[10px] font-bold text-gold-400 uppercase tracking-widest bg-gold-500/10 px-2 py-1 rounded">RTA Community</span>
+                                <i class="ph-fill ph-users text-gold-500 text-2xl animate-pulse"></i>
+                            </div>
+                            <div class="bg-dark-900 border border-white/5 rounded-xl p-3 mb-4 text-center relative overflow-hidden h-32 flex flex-col justify-end">
+                                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 hover:scale-110" style="background-image: url('gathering.jpeg')"></div>
+                                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/35 to-transparent"></div>
+                                <div class="relative z-10">
+                                    <p data-i18n="card7_img_label" class="text-[10px] font-black text-white tracking-widest uppercase drop-shadow">Kuala Lumpur Gathering</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <p data-i18n="card7_quote" class="text-gray-300 text-xs leading-relaxed italic">"RTA is more than charts. Gathering with high-net-worth young minds to break down market liquidity templates is priceless."</p>
+                            <div class="flex items-center gap-3 mt-4 border-t border-white/5 pt-4">
+                                <div class="w-8 h-8 rounded-full bg-gold-500/10 flex items-center justify-center font-bold text-gold-400 text-xs">H</div>
+                                <div>
+                                    <h5 class="text-[11px] font-bold text-white uppercase">Haziq Safwan</h5>
+                                    <p class="text-[9px] text-gray-500 uppercase font-semibold">VIP Community Member</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <div class="flex justify-center items-center gap-6 mt-12">
+                <button onclick="rotateGlobe('prev')" class="h-14 w-14 rounded-full border border-white/10 bg-white/5 text-white flex items-center justify-center hover:bg-gold-500 hover:text-black hover:border-gold-500 transition-all active:scale-95">
+                    <i class="ph-bold ph-arrow-left text-xl"></i>
+                </button>
+                <span class="text-xs font-bold tracking-[0.2em] text-gray-500 uppercase">Drag or Use Arrows</span>
+                <button onclick="rotateGlobe('next')" class="h-14 w-14 rounded-full border border-white/10 bg-white/5 text-white flex items-center justify-center hover:bg-gold-500 hover:text-black hover:border-gold-500 transition-all active:scale-95">
+                    <i class="ph-bold ph-arrow-right text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Trust & Safety Verification Section -->
+    <section class="py-20 relative z-10 overflow-hidden bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+                <!-- Quote Section -->
+                <div class="lg:col-span-1 text-left" data-aos="fade-right">
+                    <span class="text-gold-500 text-xs font-black uppercase tracking-[0.2em] block mb-2" data-i18n="sec_badge">System Audited</span>
+                    <h3 class="text-2xl font-black uppercase tracking-tight text-white mb-4" data-i18n="sec_title">Institutional <span class="text-gold-gradient">Security Grade</span></h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="sec_quote">
+                        "RTA platform integrity is continuously audited by global trust authorities. Leading cybersecurity testing systems rate our servers as fully secured, clean, and 100% encrypted."
+                    </p>
+                </div>
+                <!-- Badges Grid -->
+                <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-6" data-aos="fade-left">
+                    <!-- Badge 1: SSL Labs A+ -->
+                    <div class="glass-card p-6 rounded-2xl flex flex-col items-center text-center group hover:border-green-500/30 transition-all duration-300">
+                        <div class="w-14 h-14 bg-green-500/10 border border-green-500/20 text-green-400 rounded-full flex items-center justify-center mb-4 text-xl font-black shadow-lg shadow-green-500/10 group-hover:scale-110 transition-transform">
+                            A+
+                        </div>
+                        <h4 class="font-bold text-white text-sm uppercase tracking-wide">Qualys SSL Labs</h4>
+                        <p class="text-gray-500 text-[10px] uppercase font-bold mt-2 tracking-widest" data-i18n="sec_ssl_sub">Grade A+ Encryption</p>
+                    </div>
+                    <!-- Badge 2: VirusTotal 0 Threats -->
+                    <div class="glass-card p-6 rounded-2xl flex flex-col items-center text-center group hover:border-green-500/30 transition-all duration-300">
+                        <div class="w-14 h-14 bg-green-500/10 border border-green-500/20 text-green-400 rounded-full flex items-center justify-center mb-4 shadow-lg shadow-green-500/10 group-hover:scale-110 transition-transform">
+                            <i class="ph-bold ph-shield-check text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-white text-sm uppercase tracking-wide">VirusTotal Scanned</h4>
+                        <p class="text-gray-500 text-[10px] uppercase font-bold mt-2 tracking-widest" data-i18n="sec_vt_sub">0/74 Threats Detected</p>
+                    </div>
+                    <!-- Badge 3: Google Safe Browsing -->
+                    <div class="glass-card p-6 rounded-2xl flex flex-col items-center text-center group hover:border-green-500/30 transition-all duration-300">
+                        <div class="w-14 h-14 bg-green-500/10 border border-green-500/20 text-green-400 rounded-full flex items-center justify-center mb-4 shadow-lg shadow-green-500/10 group-hover:scale-110 transition-transform">
+                            <i class="ph-bold ph-check text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-white text-sm uppercase tracking-wide">Google Safe Browsing</h4>
+                        <p class="text-gray-500 text-[10px] uppercase font-bold mt-2 tracking-widest" data-i18n="sec_google_sub">100% Secure Domain</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="py-24 relative z-10 bg-transparent">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tight" data-i18n="com_title" data-aos="fade-up">Built by the <span class="text-gold-gradient">New Generation</span></h2>
+            <p class="text-xl text-gray-400 mb-10 leading-relaxed" data-i18n="com_desc" data-aos="fade-up" data-aos-delay="100">
+                RTA is not your father's trading academy. We are a young, aggressive, and highly analytical team navigating modern markets. We ditched the corporate suits for raw screen time, data-driven edges, and a community that actually interacts.
+            </p>
+            <div class="flex justify-center gap-8 mb-12" data-aos="zoom-in" data-aos-delay="150">
+                <div class="text-center group">
+                    <div class="text-4xl font-black text-white mb-1 group-hover:text-gold-400 transition-colors">500+</div>
+                    <div class="text-sm text-gold-500 font-bold uppercase tracking-wider" data-i18n="com_stat1">Active Members</div>
+                </div>
+                <div class="text-center group">
+                    <div class="text-4xl font-black text-white mb-1 group-hover:text-gold-400 transition-colors">4/Wk</div>
+                    <div class="text-sm text-gold-500 font-bold uppercase tracking-wider" data-i18n="com_stat2">Live Sessions</div>
+                </div>
+                <div class="text-center group">
+                    <div class="text-4xl font-black text-white mb-1 group-hover:text-gold-400 transition-colors">24/7</div>
+                    <div class="text-sm text-gold-500 font-bold uppercase tracking-wider" data-i18n="com_stat3">Support Group</div>
+                </div>
+            </div>
+            
+            <a href="https://wa.me/60167763438" target="_blank" rel="noopener noreferrer" data-i18n="com_link" class="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 font-bold text-lg transition-all border-b-2 border-gold-500/30 hover:border-gold-500 pb-1 transform hover:translate-x-2" data-aos="fade-up" data-aos-delay="200">
+                Meet the Team on WhatsApp <i class="ph-bold ph-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="join" class="py-24 relative z-10 bg-transparent">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <img src="logo.jpg" alt="RTA Logo" class="w-32 h-32 object-cover rounded-full mx-auto mb-8 border-4 border-dark-950 shadow-[0_0_30px_rgba(234,179,8,0.3)] animate-float" data-aos="zoom-in">
+            <h2 class="text-4xl md:text-6xl font-black mb-6 uppercase tracking-tight text-white" data-i18n="join_title" data-aos="fade-up">Ready to <span class="text-gold-gradient">Rise?</span></h2>
+            <p class="text-lg text-gray-400 mb-10 max-w-2xl mx-auto" data-i18n="join_desc" data-aos="fade-up" data-aos-delay="100">
+                Stop trading in the dark. Secure your spot in the RTA community today and get instant access to our upcoming live session.
+            </p>
+            
+            <form id="joinForm" class="max-w-md mx-auto space-y-4 text-left shadow-2xl p-8 rounded-3xl border border-white/5 bg-[#0a0a0a]/80 backdrop-blur-md" data-aos="fade-up" data-aos-delay="150">
+                <!-- Validation Error Message Panel -->
+                <div id="formError" class="hidden bg-red-500/10 border border-red-500/50 text-red-500 p-4 rounded-xl text-sm font-semibold mb-4"></div>
+
+                <div>
+                    <input type="text" id="userName" data-i18n-placeholder="form_name" placeholder="Your Name" required class="w-full bg-dark-900 border border-white/10 rounded-lg px-5 py-4 text-white focus:outline-none focus:border-gold-500 transition-all hover:border-gold-500/30">
+                </div>
+                <div>
+                    <input type="email" id="userEmail" data-i18n-placeholder="form_email" placeholder="Email Address" required class="w-full bg-dark-900 border border-white/10 rounded-lg px-5 py-4 text-white focus:outline-none focus:border-gold-500 transition-all hover:border-gold-500/30">
+                </div>
+                <div>
+                    <input type="tel" id="userPhone" data-i18n-placeholder="form_phone" placeholder="WhatsApp Number" required class="w-full bg-dark-900 border border-white/10 rounded-lg px-5 py-4 text-white focus:outline-none focus:border-gold-500 transition-all hover:border-gold-500/30">
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gold-500 uppercase mb-1 ml-1" data-i18n="form_dob_label">Birthday</label>
+                        <input type="date" id="userDob" required class="w-full bg-dark-900 border border-white/10 rounded-lg px-5 py-4 text-white focus:outline-none focus:border-gold-500 transition-all hover:border-gold-500/30">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gold-500 uppercase mb-1 ml-1" data-i18n="form_exp_label">Experience</label>
+                        <select id="userExperience" required class="w-full bg-dark-900 border border-white/10 rounded-lg px-5 py-4 text-white focus:outline-none focus:border-gold-500 transition-all hover:border-gold-500/30 appearance-none">
+                            <option value="" disabled selected data-i18n="form_exp_placeholder">Select Years</option>
+                            <option value="0" data-i18n="exp_0">Beginner (0 years)</option>
+                            <option value="1-2" data-i18n="exp_1">1 - 2 Years</option>
+                            <option value="3-5" data-i18n="exp_2">3 - 5 Years</option>
+                            <option value="5+" data-i18n="exp_3">5+ Years</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Custom dropdown picker for John/Eugene redirect on form submission -->
+                <div>
+                    <label class="block text-xs font-bold text-gold-500 uppercase mb-1 ml-1">Send Invite Request To</label>
+                    <div class="relative">
+                        <select id="inviteReceiver" required class="w-full bg-dark-900 border border-white/10 rounded-lg px-5 py-4 text-white focus:outline-none focus:border-gold-500 transition-all hover:border-gold-500/30 appearance-none cursor-pointer font-semibold">
+                            <option value="John">Master John</option>
+                            <option value="Eugene">Master Eugene</option>
+                        </select>
+                        <div class="absolute right-5 top-1/2 -translate-y-1/2 pointer-events-none text-gold-400 text-lg">
+                            <i class="ph-bold ph-caret-down"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" id="submitBtnText" data-i18n="form_btn" class="w-full btn-gold px-8 py-4 rounded-lg font-bold text-lg uppercase tracking-wide mt-2">
+                    Request Invite
+                </button>
+            </form>
+            <p class="text-xs text-gray-600 mt-6" data-i18n="form_note">
+                By submitting, our onboarding team will contact you to discuss your flexible capital options.
+            </p>
+        </div>
+    </section>
+
+    <!-- FLOAT LIVE CHAT WINDOW INTERACTIVE STACK -->
+    <div class="live-chat-bubble h-14 w-14 bg-gradient-to-br from-gold-400 to-gold-600 text-black flex items-center justify-center rounded-full shadow-[0_10px_30px_rgba(234,179,8,0.4)] border border-gold-300" onclick="toggleLiveChat()">
+        <i class="ph-fill ph-chats-teardrop text-2xl"></i>
+    </div>
+
+    <div class="live-chat-panel" id="liveChatPanel">
+        <!-- Panel Header -->
+        <div class="bg-gradient-to-r from-gold-500 to-gold-600 p-5 flex items-center justify-between text-black">
+            <div class="flex items-center gap-3">
+                <img src="logo.jpg" alt="RTA Logo" class="h-10 w-10 object-cover rounded-xl border border-black/10">
+                <div>
+                    <h4 class="font-black text-sm uppercase tracking-tight">RTA Live Support</h4>
+                    <p class="text-[9px] font-bold uppercase tracking-wider opacity-75">Typically replies instantly</p>
+                </div>
+            </div>
+            <button onclick="toggleLiveChat()" class="text-black hover:opacity-75 transition-opacity">
+                <i class="ph-bold ph-x text-lg"></i>
+            </button>
+        </div>
+        
+        <!-- Panel Messages View -->
+        <div class="flex-1 p-5 space-y-4 overflow-y-auto bg-dark-950 flex flex-col justify-end text-xs">
+            <div class="bg-white/5 border border-white/5 p-4 rounded-2xl rounded-tl-none max-w-[85%]">
+                <p class="text-gray-400 font-bold text-[9px] uppercase tracking-wider mb-1">RTA Mainframe Support</p>
+                <p class="text-gray-300">Welcome to Rise Trading Academy. How can we fast-track your trading growth today?</p>
+            </div>
+        </div>
+
+        <!-- Chat Options Panel -->
+        <div class="p-4 bg-dark-900 border-t border-white/5 space-y-2">
+            <button onclick="openWhatsAppChat('Join RTA Academy')" class="w-full flex items-center justify-between p-3 rounded-xl bg-green-500/10 hover:bg-green-500/20 border border-green-500/20 text-green-400 font-bold transition-all text-xs">
+                <span>Join RTA Academy</span>
+                <i class="ph-bold ph-whatsapp-logo text-lg"></i>
+            </button>
+            <button onclick="openWhatsAppChat('Inquire about RTA Indicator')" class="w-full flex items-center justify-between p-3 rounded-xl bg-gold-500/10 hover:bg-gold-500/20 border border-gold-500/20 text-gold-400 font-bold transition-all text-xs">
+                <span>RTA Indicator Whitelist</span>
+                <i class="ph-bold ph-shield-check text-lg"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Introducing Broker (IB) Selection Partner Modal (John or Eugene Selector) -->
+    <div id="careerModal" class="fixed inset-0 bg-black/90 backdrop-blur-md z-[100] hidden items-center justify-center opacity-0 transition-opacity duration-300">
+        <div class="bg-dark-900 border border-white/10 p-8 rounded-3xl w-full max-w-md relative transform scale-90 transition-transform duration-300 shadow-2xl" id="careerModalContent">
+            <button onclick="closeCareerModal()" class="absolute top-6 right-6 text-gray-400 hover:text-white transition-colors">
+                <i class="ph-bold ph-x text-2xl"></i>
+            </button>
+            
+            <div class="text-center mb-8">
+                <div class="h-20 w-20 bg-gold-500/20 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-gold-500/30 rotate-3">
+                    <i class="ph-bold ph-briefcase text-gold-500 text-4xl"></i>
+                </div>
+                <h3 class="text-2xl font-black text-white uppercase tracking-tight mb-2">Choose Your Partner</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">Choose a Master to guide you through your IB Career Path onboarding.</p>
+            </div>
+            
+            <div class="space-y-4">
+                <button onclick="contactCareerPartner('John', '60167763438')" class="w-full flex items-center justify-between p-5 rounded-2xl border border-white/10 hover:border-gold-500/50 bg-dark-950 hover:bg-white/5 transition-all group transform hover:translate-x-2">
+                    <div class="flex items-center gap-4">
+                        <div class="h-14 w-14 rounded-full bg-gradient-to-br from-gray-700 to-gray-900 flex items-center justify-center border border-white/10 shadow-inner group-hover:scale-110 transition-transform"><i class="ph-fill ph-user text-gray-400 text-2xl"></i></div>
+                        <div class="text-left"><div class="font-bold text-white group-hover:text-gold-400 transition-colors text-xl">Master John</div></div>
+                    </div>
+                    <div class="h-12 w-12 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-green-500/20 transition-colors"><i class="ph-bold ph-whatsapp-logo text-green-500 text-2xl"></i></div>
+                </button>
+                <button onclick="contactCareerPartner('Eugene', '60177967988')" class="w-full flex items-center justify-between p-5 rounded-2xl border border-white/10 hover:border-gold-500/50 bg-dark-950 hover:bg-white/5 transition-all group transform hover:translate-x-2">
+                    <div class="flex items-center gap-4">
+                        <div class="h-14 w-14 rounded-full bg-gradient-to-br from-gray-700 to-gray-900 flex items-center justify-center border border-white/10 shadow-inner group-hover:scale-110 transition-transform"><i class="ph-fill ph-user text-gray-400 text-2xl"></i></div>
+                        <div class="text-left"><div class="font-bold text-white group-hover:text-gold-400 transition-colors text-xl">Master Eugene</div></div>
+                    </div>
+                    <div class="h-12 w-12 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-green-500/20 transition-colors"><i class="ph-bold ph-whatsapp-logo text-green-500 text-2xl"></i></div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TRANSLATION DICTIONARY & LOGIC -->
+    <script>
+        // Initialize AOS with Optimized SNAPPY parameters
+        AOS.init({ 
+            duration: 400, 
+            once: true, 
+            easing: 'ease-out', 
+        });
+
+        const translations = {
+            en: {
+                nav_home: "Home", nav_benefits: "Benefits", nav_indicator: "Indicator", nav_career: "Career Path", nav_proofs: "Testimonials", nav_community: "Community", nav_join: "Join Academy",
+                hero_title: 'Rise Trading <span class="text-gold-gradient">Academy</span>',
+                hero_sub: "Trade with Edge. Grow with Community.",
+                hero_desc: "The modern hub for dedicated traders. Unlock live mentorship, institutional-grade tools, and a relentless young community designed to forge your financial freedom.",
+                hero_btn1: 'Start Your Rise <i class="ph-bold ph-arrow-right"></i>', hero_btn2: "Explore Benefits",
+                feat_title: 'Why Choose <span class="text-gold-gradient">RTA?</span>', feat_sub: "We provide the blueprint, the tools, and the environment. You bring the execution.",
+                f1_title: "Live Trading Sessions", f1_desc: "Copy our exact moves. Trade live with our mentors 3-5 times a week and lock in real-time profits together.",
+                f2_title: "Interactive Community", f2_desc: "Never trade alone. Get instant 24/7 access to our VIP WhatsApp group for daily sniper entries and market breakdowns.",
+                f3_title: "Proprietary RTA Indicator", f3_desc: 'Filter the noise. Spot high-probability setups instantly with our custom algorithm\'s clear Buy & Sell signals.',
+                f4_title: "Exciting Lucky Draws", f4_desc: "Win free trading capital. We relentlessly reward our active members with cash giveaways, funded accounts, and exclusive gear.",
+                f5_title: "Flexible Capital Onboarding", f5_desc: "Low capital? No problem. We offer highly tailored entry tiers so passionate traders can start scaling their accounts fast.",
+                f6_title: "Battle-Tested Masters", f6_desc: "No fake flexes, just raw withdrawals. Learn the exact winning blueprints from verified mentors who pull consistent daily profits.",
+                ind_badge: '<i class="ph-fill ph-star"></i> Premium Tool',
+                ind_title: 'The RTA <br><span class="text-gold-gradient">Signal Indicator</span>',
+                ind_desc: "Take the guesswork out of your charting. Available exclusively for TradingView, our custom algorithm highlights high-probability reversal zones and momentum shifts in real-time.",
+                ind_li1: "Clear Buy & Sell confirmation signals", ind_li2: "Customizable alerts sent straight to your phone", ind_li3: "Works on Forex, Crypto, and Indices",
+                ind_btn: 'Get the Indicator <i class="ph-bold ph-lock-key"></i>',
+                career_badge: '<i class="ph-bold ph-briefcase"></i> Partner Program',
+                career_title: 'Earn Daily Passive Income. <br><span class="text-gold-gradient">No Trading Required.</span>',
+                career_desc: "Don't want to risk your own capital on charts? No problem. Join our elite IB (Introducing Broker) Partner Path. Simply share your custom invite link, build your team, and generate daily passive commissions. It is the ultimate side hustle for university students and ambitious earners.",
+                ib_f1_title: "MYT 7:00 AM Payouts",
+                ib_f1_desc: "Commissions are calculated automatically and credited straight to your partner wallet every single morning with absolute precision.",
+                ib_f2_title: "Grow Sub-IB Teams",
+                ib_f2_desc: "Build a massive partner network. When friends sign up and build their teams under you, earn automated commission overrides.",
+                career_btn: 'Start Earning With Us <i class="ph-bold ph-arrow-right"></i>',
+                ib_m1: "Daily Lot Volume",
+                ib_m2: "Daily Commission (MYT 7:00 AM)",
+                ib_m3: "Sub-IB Network Size",
+                t_badge: '<i class="ph-bold ph-medal"></i> Verified Profits',
+                t_title: 'Results <span class="text-gold-gradient">Don\'t Lie</span>',
+                t_sub: "Swipe or drag the 3D globe to see live trading results and community gatherings straight from our WhatsApp VIP group.",
+                sec_badge: "System Audited",
+                sec_title: 'Institutional <span class="text-gold-gradient">Security Grade</span>',
+                sec_quote: '"RTA platform integrity is continuously audited by global trust authorities. Leading cybersecurity testing systems rate our servers as fully secured, clean, and 100% encrypted."',
+                sec_ssl_sub: "Grade A+ Encryption",
+                sec_vt_sub: "0/74 Threats Detected",
+                sec_google_sub: "100% Secure Domain",
+                com_title: 'Built by the <span class="text-gold-gradient">New Generation</span>',
+                com_desc: "RTA is not your father's trading academy. We are a young, aggressive, and highly analytical team navigating modern markets. We ditched the corporate suits for raw screen time, data-driven edges, and a community that actually interacts.",
+                com_stat1: "Active Members", com_stat2: "Live Sessions", com_stat3: "Support Group",
+                com_link: 'Meet the Team on WhatsApp <i class="ph-bold ph-arrow-right"></i>',
+                join_title: 'Ready to <span class="text-gold-gradient">Rise?</span>',
+                join_desc: "Stop trading in the dark. Secure your spot in the RTA community today and get instant access to our upcoming live session.",
+                form_name: "Your Name", form_email: "Email Address", form_phone: "WhatsApp Number", form_btn: "Request Invite", 
+                form_dob_label: "Birthday", form_exp_label: "Experience", form_exp_placeholder: "Select Years",
+                exp_0: "Beginner (0 years)", exp_1: "1 - 2 Years", exp_2: "3 - 5 Years", exp_3: "5+ Years",
+                form_note: "By submitting, our onboarding team will contact you to discuss your flexible capital options.",
+                mod_title: "Choose Your Master", mod_desc: "Contact any one of us to understand more about our personal RTA indicator!", mod_m1: "Master JJ", mod_m2: "Master Eugene", mod_m3: "Master John",
+                foot_risk: "<strong>Risk Warning:</strong> Trading foreign exchange, cryptocurrency, and other financial instruments carries a high level of risk and may not be suitable for all investors. The possibility exists that you could sustain a loss of some or all of your initial investment. Therefore, you should not invest money that you cannot afford to lose. Please ensure you fully understand the risks involved, manage your risk responsibly, and seek independent advice if necessary.",
+                msg_join: "Hi RTA! I'm ready to join.", msg_ind: "I'm interested in learning more about the personal RTA indicator.",
+                err_underage: "Apologies. You must be at least 18 years old to trade with RTA.",
+                card7_header: "RTA Community",
+                card7_img_label: "Kuala Lumpur Gathering",
+                card7_quote: '"RTA is more than charts. Gathering with high-net-worth young minds to break down market liquidity templates is priceless."',
+                card7_user_sub: "VIP Community Member"
+            },
+            ms: {
+                nav_home: "Utama", nav_benefits: "Kelebihan", nav_indicator: "Indikator", nav_career: "Kerjaya IB", nav_proofs: "Testimoni", nav_community: "Komuniti", nav_join: "Sertai Akademi",
+                hero_title: 'Rise Trading <span class="text-gold-gradient">Academy</span>',
+                hero_sub: "Berdagang dengan Kelebihan. Berkembang bersama Komuniti.",
+                hero_desc: "Hab moden untuk pedagang berdedikasi. Akses bimbingan live, alatan gred institusi, dan komuniti aktif yang direka untuk kebebasan kewangan anda.",
+                hero_btn1: 'Mula Langkah Anda <i class="ph-bold ph-arrow-right"></i>', hero_btn2: "Teroka Kelebihan",
+                feat_title: 'Kenapa Pilih <span class="text-gold-gradient">RTA?</span>', feat_sub: "Kami sediakan pelan, alatan, & persekitaran. Anda hanya laksanakan.",
+                f1_title: "Sesi Dagangan (Live)", f1_desc: "Tiru langkah kami. Trade secara live bersama mentor 3-5 kali seminggu dan jana keuntungan real-time bersama.",
+                f2_title: "Komuniti Interaktif", f2_desc: "Dapatkan akses VIP WhatsApp 24/7 untuk signal entry tajam dan analisis pasaran harian bersama grup.",
+                f3_title: "Indikator Eksklusif RTA", f3_desc: 'Tapis gangguan pasaran. Kesan setup mantap dengan signal Buy & Sell yang jelas.',
+                f4_title: "Cabutan Bertuah Hebat", f4_desc: "Menangi modal dagangan percuma. Kami sentiasa hargai ahli aktif dengan wang tunai, akaun fund, dan barangan eksklusif.",
+                f5_title: "Penyertaan Modal Fleksibel", f5_desc: "Modal rendah? Tiada masalah. Kami tawarkan tier permulaan yang fleksibel agar anda boleh kembangkan akaun dengan cepat.",
+                f6_title: "Mentor Berpengalaman", f6_desc: "Tiada gaya palsu, hanya withdrawal sebenar. Belajar pelan kemenangan tepat dari mentor yang konsisten jana profit harian.",
+                ind_badge: '<i class="ph-fill ph-star"></i> Alatan Premium',
+                ind_title: '<span class="text-gold-gradient">Indikator Signal</span><br> RTA',
+                ind_desc: "Jangan berteka-teki lagi. Eksklusif di TradingView, algoritma kami mengesan zon reversal & perubahan momentum secara real-time.",
+                ind_li1: "Signal pengesahan Buy & Sell yang sangat jelas", ind_li2: "Notifikasi laras yang terus masuk ke telefon anda", ind_li3: "Berfungsi untuk Forex, Kripto, dan Indeks",
+                ind_btn: 'Dapatkan Indikator <i class="ph-bold ph-lock-key"></i>',
+                career_badge: '<i class="ph-bold ph-briefcase"></i> Program Rakan Kongsi',
+                career_title: 'Jana Pendapatan Pasif Harian. <br><span class="text-gold-gradient">Tanpa Perlu Trade.</span>',
+                career_desc: "Tak nak risikokan modal sendiri untuk trade? Tiada masalah. Sertai laluan Kerjaya IB (Introducing Broker) elit kami. Hanya kongsi link jemputan anda, bina team anda, dan jana komisen harian secara pasif. Side hustle terbaik untuk student universiti dan sesiapa sahaja yang ingin tambah pendapatan.",
+                ib_f1_title: "Bayaran Harian Jam 7:00 Pagi MYT",
+                ib_f1_desc: "Komisen dikira secara automatik dan dikreditkan terus ke partner wallet anda setiap pagi tanpa penangguhan.",
+                ib_f2_title: "Bina Kumpulan Sub-IB",
+                ib_f2_desc: "Bina rangkaian partner yang luas. Apabila kawan-kembar mendaftar dan membina team di bawah anda, nikmati overrides komisen automatik.",
+                career_btn: 'Mula Jana Pendapatan <i class="ph-bold ph-arrow-right"></i>',
+                ib_m1: "Jumlah Lot Harian",
+                ib_m2: "Komisen Harian (7:00 Pagi MYT)",
+                ib_m3: "Saiz Rangkaian Sub-IB",
+                t_badge: '<i class="ph-bold ph-medal"></i> Keuntungan Sah',
+                t_title: 'Keputusan <span class="text-gold-gradient">Sebenar</span>',
+                t_sub: "Leret atau seret glob 3D untuk melihat hasil dagangan langsung dan perjumpaan fizikal komuniti terus dari kumpulan VIP WhatsApp kami.",
+                sec_badge: "Sistem Diaudit",
+                sec_title: 'Gred <span class="text-gold-gradient">Keselamatan Institusi</span>',
+                sec_quote: '"Integriti platform RTA sentiasa diaudit oleh pihak berkuasa keselamatan global. Sistem ujian siber terkemuka menilai pelayan kami sebagai safe, bersih dan 100% disulitkan."',
+                sec_ssl_sub: "Penyulitan Gred A+",
+                sec_vt_sub: "0/74 Ancaman Dikesan",
+                sec_google_sub: "100% Disahkan Bersih",
+                com_title: 'Dibina oleh <span class="text-gold-gradient">Generasi Baru</span>',
+                com_desc: "RTA bukanlah akademi tradisional. Kami adalah pasukan muda yang agresif di pasaran moden. Kami utamakan data dan komuniti yang benar-benar aktif.",
+                com_stat1: "Ahli Aktif", com_stat2: "Sesi Live", com_stat3: "Grup Sokongan",
+                com_link: 'Hubungi Team di WhatsApp <i class="ph-bold ph-arrow-right"></i>',
+                join_title: 'Sedia untuk <span class="text-gold-gradient">Bangkit?</span>',
+                join_desc: "Berhenti trade secara buta. Sahkan tempat anda di komuniti RTA hari ini dan dapatkan akses segera ke sesi live akan datang.",
+                form_name: "Nama Anda", form_email: "Alamat E-mel", form_phone: "Nombor WhatsApp", form_btn: "Mohon Jemputan", 
+                form_dob_label: "Tarikh Lahir", form_exp_label: "Pengalaman", form_exp_placeholder: "Pilih Tahun",
+                exp_0: "Baru (0 tahun)", exp_1: "1 - 2 Tahun", exp_2: "3 - 5 Tahun", exp_3: "5+ Tahun",
+                form_note: "Pasukan kami akan menghubungi anda untuk membincangkan pilihan modal yang fleksibel.",
+                mod_title: "Pilih Mentor Anda", mod_desc: "Hubungi mana-mana mentor untuk ketahui lebih lanjut mengenai indikator RTA!", mod_m1: "Master JJ", mod_m2: "Master Eugene", mod_m3: "Master John",
+                foot_risk: "<strong>Amaran Risiko:</strong> Berdagang pertukaran asing, mata wang kripto, dan instrumen kewangan lain membawa tahap risiko yang tinggi. Anda mungkin mengalami kerugian.",
+                msg_join: "Hai RTA! Saya berminat untuk sertai.", msg_ind: "Saya ingin tahu lebih lanjut mengenai indikator RTA.",
+                err_underage: "Maaf. Anda mesti berumur sekurang-kurangnya 18 tahun untuk berdagang dengan RTA.",
+                card7_header: "Komuniti RTA",
+                card7_img_label: "Perjumpaan Kuala Lumpur",
+                card7_quote: '"RTA lebih daripada sekadar carta. Berjumpa dengan minda muda berpendapatan tinggi untuk menganalisis model kecairan pasaran adalah sangat bernilai."',
+                card7_user_sub: "Ahli Komuniti VIP"
+            },
+            zh: {
+                nav_home: "首页", nav_benefits: "优势", nav_indicator: "指标", nav_career: "合伙人计划", nav_proofs: "实战反馈", nav_community: "社区", nav_join: "加入学院",
+                hero_title: 'Rise Trading <span class="text-gold-gradient">Academy</span>',
+                hero_sub: "凭借优势交易。与社区共同成长。",
+                hero_desc: "专为有抱负的交易者打造。解锁实时指导、机构级工具 and 充满活力的年轻社区，助您实现财务自由。",
+                hero_btn1: '开启崛起之路 <i class="ph-bold ph-arrow-right"></i>', hero_btn2: "探索优势",
+                feat_title: '为什么选择 <span class="text-gold-gradient">RTA?</span>', feat_sub: "我们提供蓝图、工具和环境。您只需执行。",
+                f1_title: "实时交易课程", f1_desc: "复制我们的准确操作。每周 3-5 次与导师一起实时交易，共同锁定实时利润。",
+                f2_title: "互动社区", f2_desc: "告别孤单交易。即时全天候访问我们的 VIP WhatsApp 群组，获取每日精准入场点。",
+                f3_title: "RTA 独意指标", f3_desc: '过滤市场噪音。通过清晰的买卖信号瞬间发现高概率的交易设置。',
+                f4_title: "激动人心的抽奖", f4_desc: "赢取免费交易资金。我们不断奖励活跃会员。",
+                f5_title: "灵活的资金入场", f5_desc: "资金不足？没问题。我们提供定制的入门层级，让交易者可以开始快速扩大账户。",
+                f6_title: "实战导师", f6_desc: "拒绝虚假炫耀，只有真实的提款。向持续获取每日利润的认证导师学习获胜蓝图。",
+                ind_badge: '<i class="ph-fill ph-star"></i> 高级工具',
+                ind_title: 'RTA <br><span class="text-gold-gradient">信号指标</span>',
+                ind_desc: "消除图表分析中的盲目猜测。专为 TradingView 提供，我们的自定义算法实时突出显示高概率的反转区域。",
+                ind_li1: "清晰的买卖确认信号", ind_li2: "可定制的警报直接发送到您的手机", ind_li3: "适用于外汇、加密货币和指数",
+                ind_btn: '获取指标 <i class="ph-bold ph-lock-key"></i>',
+                career_badge: '<i class="ph-bold ph-briefcase"></i> 合伙人计划',
+                career_title: '每日被动管道收益。 <br><span class="text-gold-gradient">无需亲自盯盘交易。</span>',
+                career_desc: "不想用自己的资金在图表上冒险？没问题！加入 RTA 专属的精英 IB（经纪商代理）计划。只需分享您的专属邀请链接建立团队，即可坐享每日自动返佣。这是大学生和野心创业者的极佳副业首选。",
+                ib_f1_title: "每日早上 7:00 自动结算",
+                ib_f1_desc: "每日佣金将由系统自动精准结算，并在每天清晨 7:00 准时打款至您的合伙人钱包中，资金极速到账。",
+                ib_f2_title: "无限级 Sub-IB 裂变",
+                ib_f2_desc: "快速建立团队。当其他合伙人通过您的下级网络注册并发展团队时，您也能自动赚取可观的佣金抽成 (Overrides)。",
+                career_btn: '立即加入并开始赚钱 <i class="ph-bold ph-arrow-right"></i>',
+                ib_m1: "每日总交易手数",
+                ib_m2: "今日佣金 (早上 7:00 结算)",
+                ib_m3: "下级代理 (Sub-IB) 团队规模",
+                t_badge: '<i class="ph-bold ph-medal"></i> 真实利润反馈',
+                t_title: '数据 <span class="text-gold-gradient">会说话</span>',
+                t_sub: "拖动或左右滑动 3D 立体地球卡片，查看来自我们 VIP 微信群组的真实盈利反馈与社群线下聚会截图。",
+                sec_badge: "系统安全审计",
+                sec_title: '机构级 <span class="text-gold-gradient">安全评级</span>',
+                sec_quote: '“RTA 平台完整性持续接受全球信任机构 of 审计。领先的安全测试系统将我们的服务器评为完全安全、无毒且 100% 军事级加密。”',
+                sec_ssl_sub: "A+ 级高级加密",
+                sec_vt_sub: "0/74 无威胁检测",
+                sec_google_sub: "100% 谷歌安全认证",
+                com_title: '由<span class="text-gold-gradient">新一代</span>打造',
+                com_desc: "RTA 不是传统的交易学院。我们是一支年轻、进取的团队。",
+                com_stat1: "活跃会员", com_stat2: "实时直播", com_stat3: "支持群组",
+                com_link: '在 WhatsApp 上认识团队 <i class="ph-bold ph-arrow-right"></i>',
+                join_title: '准备好<span class="text-gold-gradient">崛起</span>了吗？',
+                join_desc: "停止盲目交易。立即在 RTA 社区锁定您的位置，即可参加即将举行以实时直播。",
+                form_name: "您的姓名", form_email: "邮箱地址", form_phone: "WhatsApp 号码", form_btn: "申请邀请", 
+                form_dob_label: "出生日期", form_exp_label: "交易经验", form_exp_placeholder: "选择年份",
+                exp_0: "新手 (0 年)", exp_1: "1 - 2 年", exp_2: "3 - 5 年", exp_3: "5+ 年",
+                form_note: "提交后，我们的入职团队将与您联系，讨论您的灵活资金选择。",
+                mod_title: "选择您的导师", mod_desc: "联系我们任何人以深入了解我们专属的打造的 RTA 指标！", mod_m1: "导师 JJ", mod_m2: "导师 Eugene", mod_m3: "导师 John",
+                foot_risk: "<strong>风险警告：</strong> 交易外汇、加密货币具有高风险。您可能面临损失，请负责任地管理您的风险。",
+                msg_join: "你好 RTA！我准备好加入了。", msg_ind: "我有兴趣了解更多关于 RTA 专属指标的信息。",
+                err_underage: "抱歉。您必须年满 18 岁才能加入 RTA 进行交易。",
+                card7_header: "RTA Community",
+                card7_img_label: "吉隆坡线下交流会",
+                card7_quote: '“RTA 不仅仅是看图表。与高净值的年轻交易精英齐聚一堂，共同拆解市场流动性模型，这种真实的线下交流体验是无价之万。”',
+                card7_user_sub: "VIP 社区核心会员"
+            }
+        };
+
+        let currentLanguage = localStorage.getItem('rta_lang') || 'en';
+
+        function setLang(lang) {
+            currentLanguage = lang;
+            localStorage.setItem('rta_lang', lang);
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) { el.innerHTML = translations[lang][key]; }
+            });
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (translations[lang][key]) { el.placeholder = translations[lang][key]; }
+            });
+            document.getElementById('current-lang-desktop').innerText = lang.toUpperCase();
+            document.getElementById('current-lang-mobile').innerText = lang.toUpperCase();
+        }
+
+        function cycleLang() {
+            const langs = ['en', 'ms', 'zh'];
+            const currentIndex = langs.indexOf(currentLanguage);
+            const nextIndex = (currentIndex + 1) % langs.length;
+            setLang(langs[nextIndex]);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            setLang(currentLanguage);
+            setup3DCarousel();
+            startAutoplay();
+            
+            // Programmatic play guard for mobile in-app browsers
+            const video = document.getElementById('bgVideo');
+            if (video) {
+                const playPromise = video.play();
+                if (playPromise !== undefined) {
+                    playPromise.catch(error => {
+                        console.log("Autoplay blocked. Applying glowing dynamic ambient backups.", error);
+                        document.getElementById('aurora1').className = "absolute top-[10%] left-[-10%] w-[600px] h-[600px] bg-gold-500/22 blur-[120px] rounded-full animate-aurora-slow";
+                        document.getElementById('aurora2').className = "absolute top-[50%] right-[-15%] w-[700px] h-[700px] bg-gold-600/20 blur-[150px] rounded-full animate-aurora-mid";
+                        document.getElementById('aurora3').className = "absolute bottom-[-10%] left-[10%] w-[650px] h-[650px] bg-gold-700/22 blur-[130px] rounded-full animate-aurora-slow";
+                    });
+                }
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    const offsetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - 80;
+                    window.scrollTo({ top: offsetPosition, behavior: "smooth" });
+                }
+            });
+        });
+
+        // Interactive 3D Card Hover Motion for Core Features
+        document.querySelectorAll('#features .glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const rotateX = (e.clientY - rect.top - rect.height/2) / 12;
+                const rotateY = (rect.width/2 - (e.clientX - rect.left)) / 12;
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+            card.addEventListener('mouseleave', () => card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg)`);
+        });
+
+        // Form Submit & Underage Verification Logic
+        document.getElementById('joinForm').addEventListener('submit', async (event) => {
+            event.preventDefault(); 
+            const errorDiv = document.getElementById('formError');
+            errorDiv.classList.add('hidden');
+
+            const name = document.getElementById('userName').value;
+            const email = document.getElementById('userEmail').value;
+            const phone = document.getElementById('userPhone').value;
+            const dob = document.getElementById('userDob').value;
+            const exp = document.getElementById('userExperience').value;
+            const inviteReceiver = document.getElementById('inviteReceiver').value;
+            
+            // Age Verification Calculation
+            const birthDate = new Date(dob);
+            const today = new Date();
+            let age = today.getFullYear() - birthDate.getFullYear();
+            const m = today.getMonth() - birthDate.getMonth();
+            if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) { age--; }
+
+            if (age < 18) {
+                errorDiv.innerText = translations[currentLanguage]['err_underage'];
+                errorDiv.classList.remove('hidden');
+                errorDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                return;
+            }
+
+            const submitBtn = event.target.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerText = "...";
+            submitBtn.disabled = true;
+
+            const formspreeEndpoint = "https://formspree.io/f/mzdonoyk";
+            try {
+                if(formspreeEndpoint !== "https://formspree.io/f/YOUR_FORM_ID_HERE") {
+                    await fetch(formspreeEndpoint, { 
+                        method: 'POST', 
+                        headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' }, 
+                        body: JSON.stringify({ 
+                            name: name, 
+                            email: email, 
+                            whatsapp_number: phone, 
+                            dob: dob, 
+                            exp: exp,
+                            assigned_master: inviteReceiver
+                        }) 
+                    });
+                }
+            } catch (error) { console.error("Error", error); }
+
+            // Choose destination number based on user input
+            const targetPhone = inviteReceiver === 'Eugene' ? '60177967988' : '60167763438';
+            const messageText = `${translations[currentLanguage]['msg_join']}%0A%0A*Name:* ${name}%0A*Email:* ${email}%0A*WhatsApp:* ${phone}%0A*Date of Birth:* ${dob}%0A*Trading Experience:* ${exp} Years%0A*Requested Mentor:* Master ${inviteReceiver}`;
+            window.open(`https://wa.me/${targetPhone}?text=${messageText}`, '_blank');
+            
+            submitBtn.innerHTML = originalText;
+            submitBtn.disabled = false;
+            event.target.reset();
+        });
+
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        document.getElementById('mobile-menu').querySelectorAll('a').forEach(link => link.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden')));
+
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) nav.classList.add('shadow-lg', 'bg-dark-950/95');
+            else nav.classList.remove('shadow-lg', 'bg-dark-950/95');
+        });
+
+        // Choose Your Master Logic - Hardcoded to Master JJ
+        function contactJJ() {
+            const phoneNumber = "601124322543"; // Master JJ's verified number
+            const messageText = `Hi Master JJ! ${translations[currentLanguage]['msg_ind']}`;
+            window.open(`https://wa.me/${phoneNumber}?text=${messageText}`, '_blank');
+        }
+
+        // Introducing Broker (IB) Selection Partner Modal Logic (John or Eugene Selector)
+        const careerModal = document.getElementById('careerModal');
+        const careerModalContent = document.getElementById('careerModalContent');
+
+        function openCareerModal() {
+            careerModal.classList.remove('hidden'); careerModal.classList.add('flex');
+            setTimeout(() => { careerModal.classList.remove('opacity-0'); careerModalContent.classList.remove('scale-90'); }, 10);
+        }
+
+        function closeCareerModal() {
+            careerModal.classList.add('opacity-0'); careerModalContent.classList.add('scale-90');
+            setTimeout(() => { careerModal.classList.add('hidden'); careerModal.classList.remove('flex'); }, 200);
+        }
+
+        function contactCareerPartner(masterName, phoneNumber) {
+            const msg = `Hi Master ${masterName}! I am interested in applying for the RTA IB Partner Program.`;
+            window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(msg)}`, '_blank');
+            closeCareerModal();
+        }
+
+        // ==========================================
+        // Advanced 3D Globe Carousel Engine with Autoplay & Interaction Guard
+        // ==========================================
+        let currAngle = 0;
+        const totalCards = 7; 
+        const apothem = 330; 
+        let isDragging = false;
+        let startX = 0;
+        let rotationValue = 0;
+        let autoplayTimer = null;
+        const autoplayDelay = 4000; 
+
+        function setup3DCarousel() {
+            const cards = document.querySelectorAll('.globe-card');
+            cards.forEach((card, index) => {
+                const angle = index * (360 / totalCards);
+                card.style.transform = `rotateY(${angle}deg) translateZ(${apothem}px)`;
+            });
+            updateCardVisibility();
+        }
+
+        function rotateGlobe(direction) {
+            const carouselElement = document.getElementById('3d-carousel');
+            if (direction === 'next') {
+                currAngle -= (360 / totalCards);
+            } else {
+                currAngle += (360 / totalCards);
+            }
+            carouselElement.style.transform = `rotateY(${currAngle}deg)`;
+            updateCardVisibility();
+        }
+
+        function updateCardVisibility() {
+            const cards = document.querySelectorAll('.globe-card');
+            const normalizedAngle = (currAngle % 360);
+            
+            cards.forEach((card, index) => {
+                const cardAngle = index * (360 / totalCards);
+                const combinedAngle = Math.abs((cardAngle + normalizedAngle) % 360);
+                const isFacingFront = combinedAngle < 90 || combinedAngle > 270;
+                
+                if (isFacingFront) {
+                    card.style.opacity = "1";
+                    card.style.pointerEvents = "auto";
+                } else {
+                    card.style.opacity = "0.02"; 
+                    card.style.pointerEvents = "none";
+                }
+            });
+        }
+
+        function startAutoplay() {
+            stopAutoplay(); 
+            autoplayTimer = setInterval(() => {
+                rotateGlobe('next');
+            }, autoplayDelay);
+        }
+
+        function stopAutoplay() {
+            if (autoplayTimer) {
+                clearInterval(autoplayTimer);
+                autoplayTimer = null;
+            }
+        }
+
+        const outerCarouselWrap = document.getElementById('carousel-outer-wrap');
+        outerCarouselWrap.addEventListener('mouseenter', stopAutoplay);
+        outerCarouselWrap.addEventListener('mouseleave', startAutoplay);
+
+        const carouselElement = document.getElementById('3d-carousel');
+
+        carouselElement.addEventListener('mousedown', (e) => {
+            stopAutoplay();
+            isDragging = true;
+            startX = e.pageX;
+            carouselElement.style.transition = 'none';
+        });
+
+        window.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            const currentX = e.pageX;
+            const diffX = currentX - startX;
+            rotationValue = currAngle + (diffX / 4); 
+            carouselElement.style.transform = `rotateY(${rotationValue}deg)`;
+        });
+
+        window.addEventListener('mouseup', (e) => {
+            if (!isDragging) return;
+            isDragging = false;
+            carouselElement.style.transition = 'transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1)'; 
+            const segment = 360 / totalCards;
+            currAngle = Math.round(rotationValue / segment) * segment;
+            carouselElement.style.transform = `rotateY(${currAngle}deg)`;
+            updateCardVisibility();
+            startAutoplay(); 
+        });
+
+        carouselElement.addEventListener('touchstart', (e) => {
+            stopAutoplay();
+            isDragging = true;
+            startX = e.touches[0].pageX;
+            carouselElement.style.transition = 'none';
+        });
+
+        window.addEventListener('touchmove', (e) => {
+            if (!isDragging) return;
+            const currentX = e.touches[0].pageX;
+            const diffX = currentX - startX;
+            rotationValue = currAngle + (diffX / 4);
+            carouselElement.style.transform = `rotateY(${rotationValue}deg)`;
+        });
+
+        window.addEventListener('touchend', () => {
+            if (!isDragging) return;
+            isDragging = false;
+            carouselElement.style.transition = 'transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1)';
+            const segment = 360 / totalCards;
+            currAngle = Math.round(rotationValue / segment) * segment;
+            carouselElement.style.transform = `rotateY(${currAngle}deg)`;
+            updateCardVisibility();
+            startAutoplay(); 
+        });
+
+        // ==========================================
+        // Live Chat Widget Toggle & WhatsApp Bridge
+        // ==========================================
+        function toggleLiveChat() {
+            const chatPanel = document.getElementById('liveChatPanel');
+            if (chatPanel.style.display === 'flex') {
+                chatPanel.style.display = 'none';
+            } else {
+                chatPanel.style.display = 'flex';
+            }
+        }
+
+        function openWhatsAppChat(topic) {
+            const myWhatsAppNumber = "60167763438"; 
+            const encodedTopic = encodeURIComponent(topic);
+            const message = `Hi RTA Support! I have a question regarding: *${encodedTopic}*`;
+            window.open(`https://wa.me/${myWhatsAppNumber}?text=${message}`, '_blank');
+        }
+    </script>
+
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0b0dcbeb4d2f4d6181d1a4122c157126"}'></script>
+</body>
+</html>
